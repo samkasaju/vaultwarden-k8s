@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
       - name: vaultwarden
-        image: vaultwarden/server:latest
+        image: samkasa/vaultwarden:latest
 
         ports:
         - containerPort: 80
