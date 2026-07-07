@@ -7,7 +7,6 @@ on:
 
 jobs:
   build-and-push:
-
     runs-on: ubuntu-latest
 
     steps:
@@ -29,6 +28,7 @@ jobs:
           docker build -t samkasa/vaultwarden:${{ github.sha }} .
           docker tag samkasa/vaultwarden:${{ github.sha }} samkasa/vaultwarden:latest
 
+      # 👇 Add Trivy HERE
       - name: Scan Image
         uses: aquasecurity/trivy-action@0.28.0
         with:
