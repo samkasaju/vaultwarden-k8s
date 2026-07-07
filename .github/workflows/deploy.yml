@@ -34,7 +34,7 @@ jobs:
         with:
           image-ref: samkasa/vaultwarden:${{ github.sha }}
 
-       - name: Push Docker Image
+      - name: Push Docker Image
         run: |
           docker push samkasa/vaultwarden:${{ github.sha }}
           docker push samkasa/vaultwarden:latest
